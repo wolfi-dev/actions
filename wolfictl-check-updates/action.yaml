@@ -19,7 +19,7 @@ runs:
   using: "composite"
   steps:
     - name: wolfictl-check-updates
-      uses: docker://ghcr.io/wolfi-dev/sdk:latest@sha256:ed67c1a54fd1348918e9e403b0285efd3695739faa2842f2c045309cf79cff90
+      uses: docker://ghcr.io/wolfi-dev/sdk:latest@sha256:f21c2574242bdd507b643cdda94fb5d95f104728fa9ca72bf0cef16565336865
       with:
         entrypoint: wolfictl
         args: check update ${{ inputs.changed_files }}
